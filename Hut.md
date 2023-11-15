@@ -1,4 +1,3 @@
-### Hut
 
 **Base cost:**
 - 50 sticks
