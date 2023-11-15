@@ -1,1 +1,3 @@
-Welcome to the clone-experiment wiki!
+Welcome to the Clone Experiment wiki!
+
+This is a work in progress to detail all the nuances of the game.
