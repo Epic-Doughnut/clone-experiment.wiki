@@ -12,6 +12,8 @@
 
 **Emoji:** 八
 
+---
+
 ### Hut
 
 **Base cost:**
